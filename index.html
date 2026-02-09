@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Placement Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Smart Placement / Internship Tracker</h1>
+    </header>
+    <main>
+        <section id="add-application">
+            <h2>Add Application</h2>
+            <form id="application-form">
+                <label for="company-name">Company Name:</label>
+                <input type="text" id="company-name" name="company-name" required>
+
+                <label for="role">Role / Position:</label>
+                <input type="text" id="role" name="role" required>
+
+                <label for="stage">Application Stage:</label>
+                <select id="stage" name="stage">
+                    <option value="Applied">Applied</option>
+                    <option value="Online Assessment">Online Assessment</option>
+                    <option value="Interview">Interview</option>
+                    <option value="Offer">Offer</option>
+                    <option value="Rejected">Rejected</option>
+                </select>
+
+                <label for="result">Result:</label>
+                <select id="result" name="result">
+                    <option value="Pending">Pending</option>
+                    <option value="Cleared">Cleared</option>
+                    <option value="Rejected">Rejected</option>
+                </select>
+
+                <label for="applied-date">Applied Date:</label>
+                <input type="date" id="applied-date" name="applied-date" required>
+
+                <button type="submit">Add Application</button>
+            </form>
+        </section>
+
+        <section id="applications-list">
+            <h2>Applications List</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Company Name</th>
+                        <th>Role</th>
+                        <th>Stage</th>
+                        <th>Result</th>
+                        <th>Applied Date</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="applications-table-body">
+                    <!-- Dynamic rows will be added here -->
+                </tbody>
+            </table>
+        </section>
+
+        <section id="summary">
+            <h2>Summary</h2>
+            <p>Total Applications: <span id="total-applications">0</span></p>
+            <p>Number of Interviews: <span id="num-interviews">0</span></p>
+            <p>Number of Offers: <span id="num-offers">0</span></p>
+            <p>Number of Rejections: <span id="num-rejections">0</span></p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
